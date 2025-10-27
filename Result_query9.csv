@@ -1,0 +1,10 @@
+Gender,Transport Preference,COUNT(*),MIN(BMI)
+Female,Automobile,56,30.1102788964583
+Male,Automobile,151,30.0152984894319
+Male,Bike,1,38.530612244898
+Female,Motorbike,1,33.3333333333333
+Male,Motorbike,2,30.7183364839319
+Female,Public_Transportation,424,30.0799979417826
+Male,Public_Transportation,336,30.6572483774965
+Female,Walking,1,31.5886134067952
+Male,Walking,2,31.0204081632653

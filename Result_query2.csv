@@ -1,0 +1,15 @@
+Obesity_Level,Gender,Number_of_individuals
+Insufficient_Weight,Female,173
+Insufficient_Weight,Male,99
+Normal_Weight,Female,141
+Normal_Weight,Male,146
+Obesity_Type_I,Female,156
+Obesity_Type_I,Male,195
+Obesity_Type_II,Female,2
+Obesity_Type_II,Male,295
+Obesity_Type_III,Female,323
+Obesity_Type_III,Male,1
+Overweight_Level_I,Female,145
+Overweight_Level_I,Male,145
+Overweight_Level_II,Female,103
+Overweight_Level_II,Male,187
